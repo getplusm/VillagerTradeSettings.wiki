@@ -1,5 +1,5 @@
 <h1 align="center">Welcome to the VTS wiki!</h1>
-<h5 align="center">Take a look at Quiq Menu on the right side to browse wiki pages.</h5>
+<h5 align="center">Look at the menu on the right and select a language.</h5>
 
 <p align="center">
   <a href='Setup'>Setup guide</a>  •
