@@ -1,37 +1,5 @@
 ## Default config VTS
 ```yml
-# Settings:
-#  # Sets whether shift-click will be available when buying
-#  Shift_Buy:
-#    Enabled: true
-# Items:
-#  # ID of the item (any ID)
-#  random_id_1:
-#    # The item that we will use as the replacement ID. If the trade recipe is for this item, then the plugin will work
-#    Target_Item:
-#      Item:
-#        Material: BOOKSHELF
-#      # You can specify the enchantment that should be on the item. This example does not use enchantment, so here []
-#      # List of all enchantments: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
-#      Enchants: []
-#        # protection: 1 # Enchantment level. If not specified, the plugin will not work correctly!
-#    # Trade configuration
-#    Trade:
-#      # Merchant item to be replaced with yours
-#      # If you need a recipe that contains two items,
-#      # you can specify them here, but you'll need to add them to the items section
-#      # for the plugin to properly process the request.
-#      Replace_Items:
-#        # Any id
-#        emerald:
-#          Material: EMERALD
-#      # If you do not set the quantity of the item, then we will set this number as the quantity
-#      Price: 3
-#      # Replacement items. Attention! The first replacement item will be the first item on this list.
-#      Items:
-#        # Any id
-#        block:
-#          Material: EMERALD_BLOCK
 Plugin:
   # Command names that will be registered as main plugin commands.
   # Do not leave this empty. Split multiple names with a comma.
@@ -69,9 +37,13 @@ Settings:
       # Be careful, because if the chance of items is low and you have a limit,
       # then a resident may not get more than one custom recipe
       Limit: 3
-      # Sets whether custom recipes will be added only when the merchant spawns or when it is updated too.
-      One_Time: true
+      Discount:
+        # Sets whether discounts on all recipes will be disabled.
+        # You can include discounts on your own recipes using the /vts editor
+        Disabled_All: false
   Demand:
+    # The feature is available on versions above 1.18!
+    #
     # Sets whether merchant demand is enabled/disabled
     # Doc.Info:
     # Demand: This value is periodically updated by the villager that owns this merchant recipe based on
@@ -80,6 +52,8 @@ Settings:
     # the recipe's price multiplier, and can never be below zero.
     Enabled: false
   Special_Price:
+    # The feature is available on versions above 1.18!
+    #
     # Sets whether merchant special price is enabled/disabled
     # Doc.Info:
     # Special price: This value is dynamically updated whenever a player starts and stops trading with
