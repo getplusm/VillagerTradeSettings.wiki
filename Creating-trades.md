@@ -12,7 +12,7 @@ Assign a profession to the villager (To select, simply click on the message in t
 ![Traders](https://github.com/getplusm/VillagerTradeSettings/assets/114670824/a1fb4e6a-9ed9-4875-9109-82016d410479)  
 Next, assign the item you want to sell and set the price.   
 ![Create trade](https://github.com/getplusm/VillagerTradeSettings/assets/114670824/224d6179-510c-4f19-9b53-9de845a29aa5)  
-DONE, now you can create custom trades.
+DONE, now you can create custom trades.  
 ![Result Custom](https://github.com/getplusm/VillagerTradeSettings/assets/114670824/68dc0bd9-585d-4d0d-9b93-e74274ce21a3)  
 >You can also set the probability of this trade appearing, the number of times your item can be purchased, and the amount of experience gained from trading with the villager.
 
